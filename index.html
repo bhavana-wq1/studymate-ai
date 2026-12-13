@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#6c5ce7" />
+    <title>StudyMate AI</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%236860df%22/><text x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-size=%2238%22 font-family=%22sans-serif%22 font-weight=%22700%22 fill=%22white%22>S</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="StudyMate home">
+        <span class="brand-mark">S</span>
+        <span>StudyMate <b>AI</b></span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="dashboard">
+          <svg viewBox="0 0 24 24"><path d="M4 13h6V4H4v9Zm0 7h6v-5H4v5Zm10 0h6v-9h-6v9Zm0-16v5h6V4h-6Z"/></svg>
+          Dashboard
+        </button>
+        <button class="nav-item" data-view="notes">
+          <svg viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm2 4v2h10V7H7Zm0 4v2h10v-2H7Zm0 4v2h7v-2H7Z"/></svg>
+          My Notes
+        </button>
+        <button class="nav-item" data-view="flashcards">
+          <svg viewBox="0 0 24 24"><path d="M7 2h10a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3Zm1 5v2h8V7H8Zm0 4v2h8v-2H8Zm0 4v2h5v-2H8Z"/></svg>
+          Flashcards
+        </button>
+        <button class="nav-item" data-view="quiz">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 15h-2v-2h2v2Zm2.1-7.75-.9.92A3.5 3.5 0 0 0 13 13h-2v-.5a4.5 4.5 0 0 1 1.32-3.18l1.24-1.26a1.5 1.5 0 1 0-2.12-2.12l-.1.1A1.5 1.5 0 0 0 10 7H8a3.5 3.5 0 0 1 3.17-2.35 3.5 3.5 0 0 1 3.93 4.6Z"/></svg>
+          Quiz
+        </button>
+        <button class="nav-item" data-view="focus">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 5v4.59l3.2 3.2-1.42 1.42L11 12.41V7h2Z"/></svg>
+          Focus Timer
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="nav-item" data-view="settings">
+          <svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.07-.94l2.03-1.58-2-3.46-2.39.96a7.2 7.2 0 0 0-1.62-.94L14.75 3h-4.5l-.39 2.04c-.58.24-1.12.55-1.62.94L5.85 5.02l-2 3.46 2.03 1.58c-.05.31-.07.63-.07.94s.02.63.07.94l-2.03 1.58 2 3.46 2.39-.96c.5.39 1.04.7 1.62.94l.39 2.04h4.5l.4-2.04c.58-.24 1.12-.55 1.62-.94l2.39.96 2-3.46-2.02-1.58ZM12.5 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z"/></svg>
+          Settings
+        </button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+        <div>
+          <p class="eyebrow" id="todayDate"></p>
+          <h1 id="pageTitle">Good morning, Alex</h1>
+        </div>
+        <div class="top-actions">
+          <button class="icon-button" id="themeButton" aria-label="Toggle theme">◐</button>
+          <button class="avatar" aria-label="Profile">A</button>
+        </div>
+      </header>
+
+      <div id="viewRoot"></div>
+    </main>
+
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
